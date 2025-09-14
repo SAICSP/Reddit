@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import PostCard from "./components/PostCard";
+import './App.css'
 
 function App() {
   const [posts, setPosts] = useState([]);
@@ -14,7 +15,6 @@ function App() {
   }, []);
 
   return (
-    
     <div className="container">
       {posts.map((post) => (
         <PostCard key={post.data.id} post={post.data} />

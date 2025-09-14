@@ -1,0 +1,70 @@
+.post-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 15px;
+    max-width: 500px;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    word-wrap: break-word;
+    transition: transform 0.2s ease;
+    background-color:lightskyblue;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.post-selftext {
+    font-size: 1rem;
+    color: #333333;
+    margin-bottom: 12px;
+    max-height: 200px;
+    /* keeps long content in card */
+    overflow-y: auto;
+}
+
+.post-score {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-bottom: 12px;
+}
+
+.post-link {
+    text-decoration: none;
+    color: #fff;
+    background-color: #1a73e8;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.post-link:hover {
+    background-color: #155ab6;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    .post-card {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .post-title {
+        font-size: 1.25rem;
+    }
+
+    .post-selftext {
+        font-size: 0.95rem;
+        max-height: 150px;
+    }
+}
